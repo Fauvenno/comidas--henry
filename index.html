@@ -1,0 +1,524 @@
+Comidas <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comidas Henry - Los mejores asados de La Lima</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #121212;
+            color: #f5f5f5;
+            line-height: 1.5;
+            padding-bottom: 85px;
+        }
+        header {
+            background: linear-gradient(135deg, #b71c1c, #e65100);
+            text-align: center;
+            padding: 28px 16px;
+            border-bottom: 4px solid #ffb300;
+        }
+        header h1 {
+            font-size: 2rem;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+        header p {
+            color: #ffe082;
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-top: 4px;
+        }
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        .info-box {
+            background-color: #1e1e1e;
+            border-left: 5px solid #ffb300;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+        }
+        .info-box h2 {
+            color: #ffb300;
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+        }
+        .info-box p {
+            font-size: 0.95rem;
+            color: #e0e0e0;
+            margin-bottom: 4px;
+        }
+        .section-title {
+            text-align: center;
+            color: #ffb300;
+            font-size: 1.5rem;
+            margin: 24px 0 16px;
+            text-transform: uppercase;
+            border-bottom: 2px solid #333;
+            padding-bottom: 8px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+        .promo-card {
+            background-color: #1e1e1e;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+            border: 1px solid #333;
+        }
+        .promo-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .card-action {
+            padding: 14px;
+            text-align: center;
+            background-color: #252525;
+        }
+        .btn-wa {
+            display: inline-block;
+            width: 100%;
+            background-color: #25D366;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.05rem;
+            padding: 12px 16px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+        .btn-wa:hover {
+            background-color: #1ebe5d;
+        }
+        .parrilladas-box {
+            background-color: #1e1e1e;
+            border-radius: 14px;
+            padding: 18px;
+            border: 1px solid #333;
+            margin-top: 12px;
+        }
+        .parrilladas-box p.sub {
+            text-align: center;
+            color: #ccc;
+            font-size: 0.9rem;
+            margin-bottom: 14px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 16px;
+        }
+        th, td {
+            padding: 12px 10px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+        th {
+            color: #ffb300;
+            font-size: 0.95rem;
+        }
+        td.price {
+            font-weight: bold;
+            color: #4caf50;
+            text-align: right;
+            font-size: 1.05rem;
+        }
+        .floating-wa {
+            position: fixed;
+            bottom: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
+            max-width: 500px;
+            background-color: #25D366;
+            color: #fff;
+            text-align: center;
+            padding: 14px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-decoration: none;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.7);
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Comidas Henry</h1>
+        <p>★ Los mejores asados de La Lima ★</p>
+    </header>
+
+    <div class="container">
+        <div class="info-box">
+            <h2>🕒 Horarios de Atención</h2>
+            <p><strong>Almuerzos:</strong> 10:30 AM – 1:45 PM</p>
+            <p><strong>Cenas:</strong> 4:30 PM – 8:00 PM</p>
+            <p style="margin-top: 8px; color: #ffb300;">📲 <strong>Pedidos únicamente por WhatsApp:</strong> 9947-4299</p>
+        </div>
+
+        <h2 class="section-title">Promociones y Especialidades</h2>
+        
+        <div class="gallery">
+            <div class="promo-card">
+                <img src="IMG-20261209-WA0149.jpg" alt="Costillitas en Salsa Agridulce - 150 LPS">
+                <div class="card-action">
+                    <a class="btn-wa" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20quiero%20pedir%20Costillitas%20en%20Salsa%20Agridulce%20(150%20LPS)" target="_blank">
+                        📲 Pedir Costillitas (150 LPS)
+                    </a>
+                </div>
+            </div>
+
+            <div class="promo-card">
+                <img src="IMG-20261209-WA0189.jpg" alt="Menú Promocional Comidas Henry">
+                <div class="card-action">
+                    <a class="btn-wa" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20me%20interesa%20pedir%20esta%20promoci%C3%B3n%20del%20men%C3%BA" target="_blank">
+                        📲 Pedir esta promoción
+                    </a>
+                </div>
+            </div>
+
+            <div class="promo-card">
+                <img src="IMG-20261209-WA0190.jpg" alt="Especialidad Comidas Henry">
+                <div class="card-action">
+                    <a class="btn-wa" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20me%20interesa%20pedir%20este%20platillo" target="_blank">
+                        📲 Pedir este platillo
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">🔥 Parrilladas Familiares</h2>
+        <div class="parrilladas-box">
+            <p class="sub">Elige el tamaño ideal para compartir:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tamaño</th>
+                        <th style="text-align: right;">Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Parrillada para 3 personas</td>
+                        <td class="price">LPS 500</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 4 personas</td>
+                        <td class="price">LPS 650</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 5 personas</td>
+                        <td class="price">LPS 780</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 6 personas</td>
+                        <td class="price">LPS 900</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 7 personas</td>
+                        <td class="price">LPS 1,050</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 8 personas</td>
+                        <td class="price">LPS 1,200</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 9 personas</td>
+                        <td class="price">LPS 1,360</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 10 personas</td>
+                        <td class="price">LPS 1,500</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a class="btn-wa" style="text-align: center;" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20quiero%20encargar%20una%20Parrillada%20para%20___%20personas" target="_blank">
+                📲 Encargar Parrillada por WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <a class="floating-wa" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20quiero%20hacer%20un%20pedido" target="_blank">
+        💬 Hacer Pedido al 9947-4299
+    </index.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comidas Henry - Los mejores asados de La Lima</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #121212;
+            color: #f5f5f5;
+            line-height: 1.5;
+            padding-bottom: 85px;
+        }
+        header {
+            background: linear-gradient(135deg, #b71c1c, #e65100);
+            text-align: center;
+            padding: 28px 16px;
+            border-bottom: 4px solid #ffb300;
+        }
+        header h1 {
+            font-size: 2rem;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+        header p {
+            color: #ffe082;
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin-top: 4px;
+        }
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        .info-box {
+            background-color: #1e1e1e;
+            border-left: 5px solid #ffb300;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+        }
+        .info-box h2 {
+            color: #ffb300;
+            font-size: 1.15rem;
+            margin-bottom: 8px;
+        }
+        .info-box p {
+            font-size: 0.95rem;
+            color: #e0e0e0;
+            margin-bottom: 4px;
+        }
+        .section-title {
+            text-align: center;
+            color: #ffb300;
+            font-size: 1.5rem;
+            margin: 24px 0 16px;
+            text-transform: uppercase;
+            border-bottom: 2px solid #333;
+            padding-bottom: 8px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+        .promo-card {
+            background-color: #1e1e1e;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.5);
+            border: 1px solid #333;
+        }
+        .promo-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .card-action {
+            padding: 14px;
+            text-align: center;
+            background-color: #252525;
+        }
+        .btn-wa {
+            display: inline-block;
+            width: 100%;
+            background-color: #25D366;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.05rem;
+            padding: 12px 16px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+        .btn-wa:hover {
+            background-color: #1ebe5d;
+        }
+        .parrilladas-box {
+            background-color: #1e1e1e;
+            border-radius: 14px;
+            padding: 18px;
+            border: 1px solid #333;
+            margin-top: 12px;
+        }
+        .parrilladas-box p.sub {
+            text-align: center;
+            color: #ccc;
+            font-size: 0.9rem;
+            margin-bottom: 14px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 16px;
+        }
+        th, td {
+            padding: 12px 10px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+        th {
+            color: #ffb300;
+            font-size: 0.95rem;
+        }
+        td.price {
+            font-weight: bold;
+            color: #4caf50;
+            text-align: right;
+            font-size: 1.05rem;
+        }
+        .floating-wa {
+            position: fixed;
+            bottom: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 92%;
+            max-width: 500px;
+            background-color: #25D366;
+            color: #fff;
+            text-align: center;
+            padding: 14px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            text-decoration: none;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.7);
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Comidas Henry</h1>
+        <p>★ Los mejores asados de La Lima ★</p>
+    </header>
+
+    <div class="container">
+        <div class="info-box">
+            <h2>🕒 Horarios de Atención</h2>
+            <p><strong>Almuerzos:</strong> 10:30 AM – 1:45 PM</p>
+            <p><strong>Cenas:</strong> 4:30 PM – 8:00 PM</p>
+            <p style="margin-top: 8px; color: #ffb300;">📲 <strong>Pedidos únicamente por WhatsApp:</strong> 9947-4299</p>
+        </div>
+
+        <h2 class="section-title">Promociones y Especialidades</h2>
+        
+        <div class="gallery">
+            <div class="promo-card">
+                <img src="IMG-20261209-WA0149.jpg" alt="Costillitas en Salsa Agridulce - 150 LPS">
+                <div class="card-action">
+                    <a class="btn-wa" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20quiero%20pedir%20Costillitas%20en%20Salsa%20Agridulce%20(150%20LPS)" target="_blank">
+                        📲 Pedir Costillitas (150 LPS)
+                    </a>
+                </div>
+            </div>
+
+            <div class="promo-card">
+                <img src="IMG-20261209-WA0189.jpg" alt="Menú Promocional Comidas Henry">
+                <div class="card-action">
+                    <a class="btn-wa" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20me%20interesa%20pedir%20esta%20promoci%C3%B3n%20del%20men%C3%BA" target="_blank">
+                        📲 Pedir esta promoción
+                    </a>
+                </div>
+            </div>
+
+            <div class="promo-card">
+                <img src="IMG-20261209-WA0190.jpg" alt="Especialidad Comidas Henry">
+                <div class="card-action">
+                    <a class="btn-wa" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20me%20interesa%20pedir%20este%20platillo" target="_blank">
+                        📲 Pedir este platillo
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-title">🔥 Parrilladas Familiares</h2>
+        <div class="parrilladas-box">
+            <p class="sub">Elige el tamaño ideal para compartir:</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tamaño</th>
+                        <th style="text-align: right;">Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Parrillada para 3 personas</td>
+                        <td class="price">LPS 500</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 4 personas</td>
+                        <td class="price">LPS 650</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 5 personas</td>
+                        <td class="price">LPS 780</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 6 personas</td>
+                        <td class="price">LPS 900</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 7 personas</td>
+                        <td class="price">LPS 1,050</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 8 personas</td>
+                        <td class="price">LPS 1,200</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 9 personas</td>
+                        <td class="price">LPS 1,360</td>
+                    </tr>
+                    <tr>
+                        <td>Parrillada para 10 personas</td>
+                        <td class="price">LPS 1,500</td>
+                    </tr>
+                </tbody>
+            </table>
+            <a class="btn-wa" style="text-align: center;" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20quiero%20encargar%20una%20Parrillada%20para%20___%20personas" target="_blank">
+                📲 Encargar Parrillada por WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <a class="floating-wa" href="https://wa.me/50499474299?text=Hola%20Comidas%20Henry,%20quiero%20hacer%20un%20pedido" target="_blank">
+        💬 Hacer Pedido al 9947-4299
+    </a>
+
+</body>
+</html>
+Index.html
